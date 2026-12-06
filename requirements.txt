@@ -1,0 +1,7 @@
+duckdb
+requests 
+fastmcp 
+fastapi 
+uvicorn 
+httpx 
+pydantic
